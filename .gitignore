@@ -1,0 +1,9 @@
+.env
+*.db*
+__pycache__/
+logs/
+data/
+*.pid
+*.log
+.DS_Store
+.claude/
